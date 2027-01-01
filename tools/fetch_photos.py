@@ -1,16 +1,19 @@
 """מביא מועמדות לתמונות מוויקישיתוף (רישיון חופשי בלבד), בקצב עדין. התוצאה נשמרת בענף photos לבחירה ידנית."""
 import json,os,re,time,urllib.parse,urllib.request,html,sys
 UA={'User-Agent':'mabasir-recipe-app/1.0 (https://github.com/MASE101010/mabasir)'}
-def get(u,tries=6):
+T0=time.time()
+def get(u,tries=3):
     for i in range(tries):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read()
         except Exception as e:
+            w=getattr(e,'headers',None) and e.headers.get('Retry-After');print('  ',getattr(e,'code',e),'wait',w,flush=True)
             if i==tries-1: raise
-            time.sleep(8*(i+1))
+            time.sleep(min(60,int(w)) if w and w.isdigit() else 8*(i+1))
 Q=json.load(open('tools/photo_queries.json'));only=sys.argv[1:] or (open('tools/photo_only.txt').read().split() if os.path.exists('tools/photo_only.txt') else []);os.makedirs('ph',exist_ok=True);M={}
 for k,q in Q.items():
     if only and k not in only: continue
-    p={'action':'query','format':'json','formatversion':2,'generator':'search','gsrnamespace':6,'gsrlimit':16,'gsrsearch':q+' filetype:bitmap','prop':'imageinfo','iiprop':'url|size|extmetadata','iiurlwidth':640,'iiextmetadatafilter':'Artist|LicenseShortName'}
+    if time.time()-T0>40*60: break
+    p={'action':'query','format':'json','formatversion':2,'generator':'search','gsrnamespace':6,'gsrlimit':16,'gsrsearch':q+' filetype:bitmap','prop':'imageinfo','iiprop':'url|size|extmetadata','iiurlwidth':500,'iiextmetadatafilter':'Artist|LicenseShortName'}
     j={}
     for t in range(6):
         try: j=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p)))
