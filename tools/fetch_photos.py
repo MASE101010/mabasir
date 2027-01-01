@@ -28,7 +28,7 @@ for k in (only or Q):
         try: b=get(i['thumburl'])
         except Exception: continue
         f=f'{k}__{n}.jpg';open('ph/'+f,'wb').write(b)
-        M[k].append({'f':f,'t':pg['title'][5:],'a':re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',m.get('Artist',{}).get('value','')))).strip()[:60],'l':lic});n+=1;time.sleep(3)
-        if n==4: break
+        M[k].append({'f':f,'t':pg['title'][5:],'a':re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',m.get('Artist',{}).get('value','')))).strip()[:60],'l':lic});n+=1;time.sleep(6)
+        if n==3: break
     print(k,n,flush=True);time.sleep(1)
 json.dump(M,open('ph/meta.json','w'),ensure_ascii=False)
