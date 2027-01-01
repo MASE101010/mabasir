@@ -2,7 +2,7 @@
 (function(root){
 var ING=root.ING, R_RAW=root.R_RAW, PH=root.PHOTOS||{};
 /* כמה תמונות למנה דומה: כל מתכון מקבל אחת קבועה */
-function photo(r){var l=PH[r.ph];if(!l)return r.id;var h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))>>>0;return l[h%l.length]}
+function photo(r){var l=PH[r.id]||PH[r.ph];if(!l)return r.id;var h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))>>>0;return l[h%l.length]}
 var REC=R_RAW.map(function(r){
   var al={},av={};
   r.i.forEach(function(x){var g=ING[x[0]];g.f.split('').forEach(function(f){al[f]=1});if(g.a)av[g.a]=1});
