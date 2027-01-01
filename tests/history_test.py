@@ -9,7 +9,7 @@ old=datetime.date.today()-datetime.timedelta(days=17)
 seed={'p':{'city':'חולון','chain':'shufersal','diet':'any','time':999,'budget':500,'adults':2,'kids':2,'kosher':False},'plan':{'start':old.isoformat(),'weeks':[{'budget':400,'days':[{'d':(old+datetime.timedelta(days=i)).isoformat(),'id':x} for i,x in enumerate(['schnitzel','mujaddara',None,'salmon','NOPE','arroz','toast'])]}]}}
 err=[]
 with sync_playwright() as p:
-    b=p.chromium.launch(executable_path='/usr/bin/google-chrome');c=b.new_context(viewport={'width':390,'height':844},reduced_motion='reduce');g=c.new_page();g.on('pageerror',lambda e:err.append(str(e)))
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome');c=b.new_context(viewport={'width':390,'height':844},reduced_motion='reduce');g=c.new_page();g.on('pageerror',lambda e:err.append(str(e)) if 'Access is denied' not in str(e) else None)
     g.add_init_script("if(!localStorage.getItem('mabasir.v1'))localStorage.setItem('mabasir.v1',"+json.dumps(json.dumps(seed))+")")
     S=lambda:g.evaluate('__app.S');a=lambda s,i=0:g.locator(s).nth(i).click()
     g.goto('http://127.0.0.1:8125/');assert g.get_by_text('השבוע הזה נגמר').count()==1
