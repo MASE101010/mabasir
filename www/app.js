@@ -354,6 +354,7 @@ function goBack(){if(document.querySelector('.inter')){document.querySelector('.
 /* מחירים חיים */
 function loadPrices(say){return fetch(CFG.PRICES+(CFG.PRICES.indexOf('?')<0?'?':'&')+'t='+Math.floor(Date.now()/3e5),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j||!j.chains)throw 0;var ch=JSON.stringify(j)!==JSON.stringify(live);live=j;try{localStorage.setItem(KEY+'.prices',JSON.stringify(j))}catch(e){}if(ch&&V.v==='main'&&!V.pop&&(!V.sheet||V.sheet.t==='compare')&&document.activeElement.tagName!=='INPUT')rr()}).catch(function(){if(say)toast('אין כרגע חיבור למחירים. נסו שוב בעוד כמה דקות')})}
 try{live=JSON.parse(localStorage.getItem(KEY+'.prices')||'null')}catch(e){}
+if(!live&&window.PRICES0)live=window.PRICES0;
 loadPrices();setInterval(loadPrices,CFG.REFRESH_MIN*6e4);document.addEventListener('visibilitychange',function(){if(!document.hidden)loadPrices()});
 var CP=window.Capacitor&&window.Capacitor.Plugins;if(CP&&CP.App&&window.Capacitor.isNativePlatform())CP.App.addListener('backButton',function(){if(!goBack())CP.App.exitApp()});
 window.__app={get V(){return V},get S(){return S},render:render,back:goBack};
