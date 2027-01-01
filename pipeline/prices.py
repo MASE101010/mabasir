@@ -126,14 +126,37 @@ def scrape(src, kind, limit):
         shutil.rmtree(d, ignore_errors=True)
 
 
+# סמלי היישובים של הלמ״ס, כפי שהרשתות מפרסמות בקובצי הסניפים
+CITY = {x.rsplit(' ', 1)[1]: x.rsplit(' ', 1)[0] for x in '''ירושלים 3000,תל אביב-יפו 5000,חיפה 4000,ראשון לציון 8300,פתח תקווה 7900,אשדוד 70,נתניה 7400,באר שבע 9000,בני ברק 6100,חולון 6600,רמת גן 8600,אשקלון 7100,רחובות 8400,בת ים 6200,בית שמש 2610,כפר סבא 6900,הרצליה 6400,חדרה 6500,מודיעין-מכבים-רעות 1200,לוד 7000,רמלה 8500,רעננה 8700,הוד השרון 9700,נצרת 7300,גבעתיים 6300,קריית אתא 6800,נהרייה 9100,קריית גת 2630,ביתר עילית 3780,אום אל-פחם 2710,אילת 2600,ראש העין 2640,עפולה 7700,נס ציונה 7200,עכו 7600,אלעד 1309,רמת השרון 2650,כרמיאל 1139,טבריה 6700,קריית מוצקין 8200,טייבה 2730,שפרעם 8800,נוף הגליל 1061,קריית ביאליק 9500,קריית ים 9600,קריית אונו 2620,צפת 8000,נתיבות 246,אור יהודה 2400,דימונה 2200,סחנין 7500,יבנה 2660,באקה אל-גרבייה 6000,אופקים 31,מודיעין עילית 3797,מעלה אדומים 3616,אריאל 3570,טירת כרמל 2100,מגדל העמק 874,שדרות 1031,קריית מלאכי 1034,ערד 2560,נשר 2500,גבעת שמואל 681,יקנעם עילית 240,קריית שמונה 2800,מעלות-תרשיחא 1063,בית שאן 9200,יהוד-מונוסון 9400,באר יעקב 2530,גדרה 2550,גן יבנה 166,זכרון יעקב 9300,פרדס חנה-כרכור 7800,שוהם 1304,מבשרת ציון 1015,כפר יונה 168,חריש 1247'''.split(',')}
+
+
+def city_key(t):
+    return re.sub(r'[^א-ת]', '', t).replace('קריית', 'קרית').replace('נהרייה', 'נהריה').replace('תקווה', 'תקוה')
+
+
+NAMES = {city_key(v): v for v in CITY.values()}
+NAMES.update({'תלאביב': 'תל אביב-יפו', 'מודיעין': 'מודיעין-מכבים-רעות', 'יהוד': 'יהוד-מונוסון', 'יקנעם': 'יקנעם עילית', 'פרדסחנה': 'פרדס חנה-כרכור', 'מעלות': 'מעלות-תרשיחא', 'זיכרוןיעקב': 'זכרון יעקב'})
+
+
+BY_LEN = sorted(set(NAMES.values()), key=len, reverse=True)
+CITY_RE = {v: '(' + '|'.join(re.escape(x).replace('קריית', 'קרי?ית').replace('נהרייה', 'נהריי?ה').replace('תקווה', 'תקוו?ה').replace(r'\ ', '[ -]') for x in {v, v.split('-')[0].split(' עילית')[0] if v != 'אום אל-פחם' else 'אום אל[ -]?פחם'}) + ')' for v in BY_LEN}
+
+
 def cities(files):
     n = {}
     for raw in files:
         try:
             for node in ET.fromstring(decode(raw)).iter():
                 k = {c.tag.lower(): (c.text or '').strip() for c in node}
-                if k.get('storeid') and k.get('city') and not k['city'].isdigit():
-                    n[k['city']] = n.get(k['city'], 0) + 1
+                if not k.get('storeid') or re.search('אינטרנט|אונליין|אתר', k.get('storename', '')) or 'online' in k.get('storename', '').lower():
+                    continue
+                v = k.get('city', '').strip()
+                c = CITY.get(v.lstrip('0')) if v.isdigit() else NAMES.get(city_key(v), v)
+                if not c:
+                    nm = k.get('storename', '')
+                    c = next((v2 for v2 in BY_LEN if re.search(r'(?<![א-ת])' + CITY_RE[v2] + r'(?![א-ת])', nm)), None)
+                if c:
+                    n[c] = n.get(c, 0) + 1
         except Exception:
             pass
     return n
@@ -151,7 +174,7 @@ def one_chain(c, items, limit, stores, raw=''):
         raise RuntimeError(f'only {len(got)} products matched')
     sf = scrape(c['src'], 'STORE_FILE', 1) if stores else []
     if raw and sf:
-        open(f"{raw}/{c['id']}.stores", 'wb').write(decode(sf[0])[:4000])
+        open(f"{raw}/{c['id']}.stores", 'wb').write(decode(sf[0]))
     return got, cities(sf)
 
 
@@ -165,16 +188,17 @@ def main():
         res = {}
     res.setdefault('chains', {}); res.setdefault('branches', {})
     ok = 0
+    now = dt.datetime.now(dt.timezone.utc); weekly = now.weekday() == 5 and now.hour == 2  # רשימת הסניפים מתרעננת פעם בשבוע
     todo = [c for c in cat['chains'] if not o.only or c['id'] in o.only.split(',')]
     with cf.ProcessPoolExecutor(o.jobs) as ex:
-        jobs = {ex.submit(one_chain, c, cat['items'], o.limit, o.stores or c['id'] not in res['branches'], o.raw): c for c in todo}
+        jobs = {ex.submit(one_chain, c, cat['items'], o.limit, o.stores or weekly or not res['branches'].get(c['id']), o.raw): c for c in todo}
         for j in cf.as_completed(jobs):
             cid = jobs[j]['id']
             try:
                 got, br = j.result()
                 res['chains'][cid] = {'updated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'items': got}
                 if br:
-                    res['branches'][cid] = br
+                    res['branches'][cid] = br; print(cid, sum(br.values()), 'stores in', len(br), 'cities')
                 ok += 1; print(cid, len(got), 'products')
             except Exception as e:
                 print(cid, 'FAILED, keeping last prices:', e, file=sys.stderr)

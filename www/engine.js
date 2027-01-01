@@ -1,6 +1,8 @@
 /* המנוע: סינון מתכונים, סל קניות, תכנון לפי תקציב. בלי DOM, כדי שאפשר יהיה לבדוק אוטומטית. */
 (function(root){
-var ING=root.ING, R_RAW=root.R_RAW;
+var ING=root.ING, R_RAW=root.R_RAW, PH=root.PHOTOS||{};
+/* כמה תמונות למנה דומה: כל מתכון מקבל אחת קבועה */
+function photo(r){var l=PH[r.ph];if(!l)return r.id;var h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))>>>0;return l[h%l.length]}
 var REC=R_RAW.map(function(r){
   var al={},av={};
   r.i.forEach(function(x){var g=ING[x[0]];g.f.split('').forEach(function(f){al[f]=1});if(g.a)av[g.a]=1});
@@ -14,7 +16,7 @@ var REC=R_RAW.map(function(r){
   if(has('egg')&&r.i.some(function(x){return x[0]==='egg'&&x[1]>=4}))lv.push('eggs');
   if(av.tofu)lv.push('tofu');if(av.beans)lv.push('beans');if(has('pasta')||has('lasagna')||has('gnocchi'))lv.push('pasta');
   if(/soup/.test(r.st))lv.push('soup');if(/sandwich/.test(r.st))lv.push('sandwich');if(has('rice')||has('arborio')||has('couscous')||has('ptitim'))lv.push('grain');if(has('lettuce')||(has('tomato')&&has('cucumber')))lv.push('salad');if(al.D&&(has('yellowcheese')||has('mozzarella')||has('parmesan')||has('feta')))lv.push('cheese');
-  return Object.assign({},r,{al:al,av:av,veg:veg,vegan:r.k==='parve'&&!al.E&&!al.D&&!al.F&&!has('honey'),pesc:veg||r.k==='fish',pr:pr,lv:lv,sty:r.st.split(' ')});
+  return Object.assign({},r,{al:al,av:av,veg:veg,vegan:r.k==='parve'&&!al.E&&!al.D&&!al.F&&!has('honey'),pesc:veg||r.k==='fish',pr:pr,lv:lv,sty:r.st.split(' '),img:photo(r),fam:r.fam||r.id,base:r.ph||r.id});
 });
 var RB={};REC.forEach(function(r){RB[r.id]=r});
 
@@ -74,12 +76,18 @@ function plan(p,n,budget,opts){
   if(pool.length<Math.min(n,3)){var wide=REC.filter(function(r){return hardOk(r,p,true)});if(wide.length>pool.length){pool=wide;relaxed=true}}
   if(!pool.length)return {ids:[],relaxed:relaxed,pool:0};
   var sc={};pool.forEach(function(r){sc[r.id]=score(r,p,opts.fav)+rnd()*2.4-(used.indexOf(r.id)>=0?4:0)});
+  /* ספרייה גדולה: בודקים לעומק את המתאימים ביותר ואת הזולים ביותר */
+  var full=pool.length;
+  if(pool.length>130){var by=pool.slice().sort(function(a,b){return sc[b.id]-sc[a.id]}),top=by.slice(0,80),rest=by.slice(80),mc={};
+    rest.forEach(function(r){mc[r.id]=mealCost(r.id,mult,p.pantry,p.chain,opts.live)-sc[r.id]*1.5});
+    pool=top.concat(rest.sort(function(a,b){return mc[a.id]-mc[b.id]}).slice(0,50))}
   var costOf=function(ids){return cart(ids.map(function(i){return {id:i,mult:mult}}),p.pantry,p.chain,opts.live).total};
   var val=function(ids){
-    var c=costOf(ids),v=0,cnt={},kinds={};
-    ids.forEach(function(i){cnt[i]=(cnt[i]||0)+1;v+=sc[i];var k=RB[i].k+RB[i].c;kinds[k]=(kinds[k]||0)+1});
+    var c=costOf(ids),v=0,cnt={},kinds={},fam={};
+    ids.forEach(function(i){cnt[i]=(cnt[i]||0)+1;v+=sc[i];var R=RB[i],k=R.k+R.c,f='f:'+R.fam,g='g:'+R.img;kinds[k]=(kinds[k]||0)+1;fam[f]=(fam[f]||0)+1;fam[g]=(fam[g]||0)+1});
     for(var a in cnt)if(cnt[a]>1)v-=(cnt[a]-1)*9;
     for(var b in kinds)if(kinds[b]>1)v-=(kinds[b]-1)*.8;
+    for(var e in fam)if(fam[e]>1)v-=(fam[e]-1)*3.5;
     var ov=c-budget;if(ov>0)v-=30+ov/Math.max(1,budget)*220;
     v-=c/Math.max(1,budget)*(p.low?14:1.2);
     return v;
@@ -91,7 +99,7 @@ function plan(p,n,budget,opts){
     for(var s=0;s<n;s++)for(var j=0;j<ids.length;j++){if(ids[j]===cur[s])continue;var t=cur.slice();t[s]=ids[j];var v=val(t);if(v>best+1e-9){best=v;cur=t;moved=true}}
   }
   cur.sort(function(){return rnd()-.5});
-  return {ids:cur,relaxed:relaxed,pool:pool.length,cost:costOf(cur)};
+  return {ids:cur,relaxed:relaxed,pool:full,cost:costOf(cur)};
 }
 function range(p,n){var k=Math.max(1,portions(p)*n);var lo=Math.max(30,Math.round(k*6/10)*10),hi=Math.max(lo+100,Math.round(k*45/10)*10);return {lo:lo,hi:hi,mid:Math.round(k*17/10)*10}}
 
