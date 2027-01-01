@@ -1,7 +1,7 @@
 name: prices
 # כל שעה: אוסף מחירים מהרשתות ושומר אותם בענף data, שממנו האפליקציה קוראת
 on:
-  schedule: [{cron: '17 * * * *'}]
+  schedule: [{cron: '43 * * * *'}]
   workflow_dispatch:
   push: {branches: [main], paths: ['pipeline/**', 'www/catalog.js', '.github/workflows/prices.yml']}
 permissions: {contents: write}
