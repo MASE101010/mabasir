@@ -7,6 +7,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 UNITS = [(r'ק.?ג|קילו|kg', 'g', 1000), (r'מיליליטר|מ.?ל\b|מל\b|ml', 'ml', 1), (r'ליטר|^ל.?$', 'ml', 1000), (r'גר|^ג.?$|gr', 'g', 1), (r"יח|מארז|unit", 'u', 1)]
 NAME_SIZE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(ק\"?''?ג|קילו|מ\"?''?ל|מל|ליטר|ל'|גרם|גר'?|ג'|יח'?|יחידות)")
 
+NOT_FOOD = re.compile(r'חתול|לכלב|כלבים|שמפו|סבון|מרכך|לתינוק|גרבר|מטרנה')
+
 
 def num(x):
     try:
@@ -70,6 +72,8 @@ def match(catalog, items):
     rules = {k: (g, re.compile(g['m']), re.compile(g['x'])) for k, g in catalog.items()}
     out = {}
     for it in items:
+        if NOT_FOOD.search(it['name']):
+            continue
         for k, (g, yes, no) in rules.items():
             if not yes.search(it['name']) or no.search(it['name']):
                 continue
@@ -116,7 +120,7 @@ def scrape(src, kind, limit):
                          output_configuration={'output_mode': 'disk', 'base_storage_path': d + '/f'},
                          status_configuration={'database_type': 'json', 'base_path': d + '/s'})
         t.start(limit=limit); t.join()
-        fs = [f for f in glob.glob(d + '/f/**/*', recursive=True) if os.path.isfile(f) and re.search(r'\.(xml|gz|zip)$', f, re.I)]
+        fs = [f for f in glob.glob(d + '/f/**/*', recursive=True) if os.path.isfile(f)]  # חלק מהרשתות שומרות בלי סיומת
         return [open(f, 'rb').read() for f in fs]
     finally:
         shutil.rmtree(d, ignore_errors=True)
@@ -136,7 +140,7 @@ def cities(files):
 
 
 def one_chain(c, items, limit, stores, raw=''):
-    rows = merge_branches(scrape(c['src'], 'PRICE_FULL_FILE', limit))
+    rows = merge_branches(scrape(c['src'], 'PRICE_FULL_FILE', limit * 3 if c['id'] == 'shufersal' else limit))
     if raw:  # רשימת המוצרים המלאה, לכיול כללי הזיהוי
         os.makedirs(raw, exist_ok=True)
         with gzip.open(f"{raw}/{c['id']}.json.gz", 'wt', encoding='utf-8') as f:
@@ -145,7 +149,10 @@ def one_chain(c, items, limit, stores, raw=''):
     got = match(items, rows)
     if len(got) < 15:
         raise RuntimeError(f'only {len(got)} products matched')
-    return got, cities(scrape(c['src'], 'STORE_FILE', 1)) if stores else None
+    sf = scrape(c['src'], 'STORE_FILE', 1) if stores else []
+    if raw and sf:
+        open(f"{raw}/{c['id']}.stores", 'wb').write(decode(sf[0])[:4000])
+    return got, cities(sf)
 
 
 def main():
