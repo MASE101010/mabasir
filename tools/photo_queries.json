@@ -217,5 +217,17 @@
 "soup-veg": "vegetable soup bowl",
 "soup-pumpkin": "pumpkin soup bowl",
 "couscous2": "couscous dish plate",
-"eggplant-stuffed2": "imam bayildi"
+"eggplant-stuffed2": "imam bayildi",
+"x-lasagna": "lasagna bolognese",
+"x-cheeseburger": "cheeseburger",
+"x-parm": "chicken parmigiana",
+"x-strog": "beef stroganoff",
+"x-moussaka": "moussaka",
+"x-caesar": "chicken caesar salad",
+"x-pizza": "chicken pizza",
+"x-pie": "shepherds pie",
+"x-pasta-chicken": "chicken alfredo pasta",
+"pasta-bolo": "spaghetti bolognese",
+"pasta-arr": "penne arrabbiata",
+"pasta-pst": "pesto pasta"
 }

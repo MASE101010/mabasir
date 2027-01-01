@@ -6,7 +6,7 @@ permissions: {contents: write}
 jobs:
   get:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/fetch_photos.py && ls ph | wc -l
