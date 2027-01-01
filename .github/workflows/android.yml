@@ -11,7 +11,7 @@ jobs:
         with: {distribution: temurin, java-version: '21'}
       - run: npm ci
       - run: npx cap add android && ADMOB_ANDROID="${{ vars.ADMOB_ANDROID }}" node native/patch.js
-      - run: npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#1b3fab' --splashBackgroundColor '#1b3fab'
+      - run: npx --yes @capacitor/assets@3 generate --android --iconBackgroundColor '#0d4a3a' --splashBackgroundColor '#0d4a3a'
       - run: npx cap sync android && cd android && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with: {name: mabasir-apk, path: android/app/build/outputs/apk/debug/*.apk, retention-days: 3}

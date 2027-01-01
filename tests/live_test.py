@@ -16,9 +16,9 @@ with sync_playwright() as p:
     g.on('pageerror',lambda e:err.append(str(e)));g.route('**/prices.json*',lambda r:r.fulfill(json=pj))
     g.add_init_script("if(!localStorage.getItem('mabasir.v1'))localStorage.setItem('mabasir.v1',"+json.dumps(json.dumps(plan))+")")
     g.goto('http://127.0.0.1:8124/');g.wait_for_timeout(500);g.screenshot(path='/tmp/L1.png')
-    g.click('[data-a=tab][data-v=list]');g.screenshot(path='/tmp/L2.png');t1=g.locator('.hero .tag').get_attribute('aria-label')
-    g.click('[data-a=compare]');g.wait_for_timeout(300);g.screenshot(path='/tmp/L3.png');g.click('[data-a=pickchain][data-v=ramilevy]');t2=g.locator('.hero .tag').get_attribute('aria-label');n=g.locator('.note').first.inner_text()
+    g.click('[data-a=tab][data-v=list]');g.screenshot(path='/tmp/L2.png');t1=g.locator('.money .tag').get_attribute('aria-label')
+    g.click('[data-a=compare]');g.wait_for_timeout(300);g.screenshot(path='/tmp/L3.png');g.click('[data-a=pickchain][data-v=ramilevy]');t2=g.locator('.money .tag').get_attribute('aria-label');n=g.locator('.note').first.inner_text()
     # רשת נופלת: נשארים המחירים האחרונים
-    g.unroute('**/prices.json*');g.route('**/prices.json*',lambda r:r.abort());g.reload();g.wait_for_timeout(300);g.click('[data-a=tab][data-v=list]');t3=g.locator('.hero .tag').get_attribute('aria-label')
+    g.unroute('**/prices.json*');g.route('**/prices.json*',lambda r:r.abort());g.reload();g.wait_for_timeout(300);g.click('[data-a=tab][data-v=list]');t3=g.locator('.money .tag').get_attribute('aria-label')
     print(t1,t2,t3,n,err);assert t2==t3 and t1!=t2 and not err
     b.close()

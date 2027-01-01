@@ -22,6 +22,7 @@ var RB={};REC.forEach(function(r){RB[r.id]=r});
 
 function eqOk(r,have){return r.eq.split('|').some(function(a){return a.split('+').every(function(e){return have.indexOf(e)>=0})})}
 function hardOk(r,p,ignoreSoft){
+  if(r.mix&&p.kosher!==false)return false;
   if(p.diet==='vegetarian'&&!r.veg)return false;
   if(p.diet==='vegan'&&!r.vegan)return false;
   if(p.diet==='pescatarian'&&!r.pesc)return false;
