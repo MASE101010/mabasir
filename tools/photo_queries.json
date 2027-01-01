@@ -1,7 +1,7 @@
 {
 "pasta-mushroom": "mushroom pasta",
 "pasta-broccoli": "broccoli pasta",
-"pasta-eggplant": "pasta alla norma eggplant",
+"pasta-eggplant": "pasta norma",
 "pasta-zucchini": "zucchini pasta",
 "pasta-spinach": "spinach pasta",
 "pasta-peas": "pasta with peas",
@@ -200,5 +200,22 @@
 "veg-beans": "green beans tomato sauce",
 "veg-stew": "vegetable stew",
 "veg-chili": "bean chili bowl",
-"veg-chili2": "vegetarian chili"
+"veg-chili2": "vegetarian chili",
+"fish-salmon-baked2": "salmon fillet potatoes plate",
+"soup-sweetpotato2": "sweet potato carrot soup bowl",
+"fritter-broccoli2": "broccoli patties",
+"frittata4": "frittata vegetables pan",
+"tray-legs2": "roasted chicken thighs vegetables",
+"meatballs-tom": "meatballs tomato sauce",
+"kebab2": "adana kebab plate",
+"skewer3": "chicken kebab grilled skewers",
+"stew-lamb": "beef stew carrots potatoes bowl",
+"salad-greek": "greek salad",
+"salad-caesar": "grilled chicken salad",
+"bowl-veg": "vegetable grain bowl",
+"pilaf2": "pilaf plate",
+"soup-veg": "vegetable soup bowl",
+"soup-pumpkin": "pumpkin soup bowl",
+"couscous2": "couscous dish plate",
+"eggplant-stuffed2": "imam bayildi"
 }

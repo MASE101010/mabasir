@@ -7,12 +7,16 @@ def get(u,tries=6):
         except Exception as e:
             if i==tries-1: raise
             time.sleep(8*(i+1))
-Q=json.load(open('tools/photo_queries.json'));only=sys.argv[1:];os.makedirs('ph',exist_ok=True);M={}
+Q=json.load(open('tools/photo_queries.json'));only=sys.argv[1:] or (open('tools/photo_only.txt').read().split() if os.path.exists('tools/photo_only.txt') else []);os.makedirs('ph',exist_ok=True);M={}
 for k,q in Q.items():
     if only and k not in only: continue
-    p={'action':'query','format':'json','formatversion':2,'generator':'search','gsrnamespace':6,'gsrlimit':16,'gsrsearch':q+' filetype:bitmap','prop':'imageinfo','iiprop':'url|size|extmetadata','iiurlwidth':640,'iiextmetadatafilter':'Artist|LicenseShortName','maxlag':5}
-    try: j=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p)))
-    except Exception as e: print(k,'FAIL',e);continue
+    p={'action':'query','format':'json','formatversion':2,'generator':'search','gsrnamespace':6,'gsrlimit':16,'gsrsearch':q+' filetype:bitmap','prop':'imageinfo','iiprop':'url|size|extmetadata','iiurlwidth':640,'iiextmetadatafilter':'Artist|LicenseShortName'}
+    j={}
+    for t in range(6):
+        try: j=json.loads(get('https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode(p)))
+        except Exception as e: j={'error':str(e)}
+        if 'error' not in j: break
+        print(k,j['error'],flush=True);time.sleep(10*(t+1))
     n=0;M[k]=[]
     for pg in sorted(j.get('query',{}).get('pages',[]),key=lambda x:x['index']):
         i=pg['imageinfo'][0];m=i.get('extmetadata',{});lic=m.get('LicenseShortName',{}).get('value','');r=i['width']/max(1,i['height'])
