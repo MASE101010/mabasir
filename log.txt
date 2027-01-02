@@ -1,0 +1,516 @@
+Logger       2027-01-02 15:07:16,591 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:16,612 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:16,620 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:16,630 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:16,635 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:16,636 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2, body=None
+Logger       2027-01-02 15:07:16,654 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:16,718 WARNING  [Thread-1 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:17,392 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=1, body=None
+Logger       2027-01-02 15:07:17,393 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=3, body=None
+Logger       2027-01-02 15:07:17,393 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=2, body=None
+Logger       2027-01-02 15:07:17,395 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=4, body=None
+Logger       2027-01-02 15:07:17,397 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=5, body=None
+Logger       2027-01-02 15:07:17,789 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:17,795 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=https://prices.shufersal.co.il//FileObject/UpdateCategory?catID=2&page=6, body=None
+Logger       2027-01-02 15:07:17,798 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-049-20261101-032630.gz?sv=2014-02-14&sr=b&sig=nk62hfavztgas1WUxoMj0CN%2BmRh3wY1uBmhsOjKKMB4%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:17,800 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-065-20270102-030000.gz?sv=2014-02-14&sr=b&sig=XFX3Vl2oiXhzRmzZ2UM9XzStBCMdNcnPQon1M5wpGOk%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:17,802 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-068-20270102-030000.gz?sv=2014-02-14&sr=b&sig=s1BYNDXu6iXXi411R8qDbmAMV6TqV1PEfFCfI0D%2F4Ms%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:17,803 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-076-20270102-030000.gz?sv=2014-02-14&sr=b&sig=xdQyDpMbc74wq6wXyClZn0EYe9fvj473hGKaorjNeXU%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:17,805 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-077-20270102-030000.gz?sv=2014-02-14&sr=b&sig=0HAmhOFVntfhRxF8V2j%2B52hk0MUq6692JebQ%2BC0CGLk%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:17,810 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:17,814 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:17,819 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:17,822 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:18,200 WARNING  [Thread-1 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:18,840 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 438155 bytes.
+Logger       2027-01-02 15:07:18,857 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-077-20270102-030000.gz?sv=2014-02-14&sr=b&sig=0HAmhOFVntfhRxF8V2j%2B52hk0MUq6692JebQ%2BC0CGLk%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-077-20270102-030000.xml
+Logger       2027-01-02 15:07:18,857 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 379226 bytes.
+Logger       2027-01-02 15:07:18,864 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-083-20270102-030000.gz?sv=2014-02-14&sr=b&sig=StacgfBeU6%2B9CJmCxRD27X99HLARmoYtDo6hsi1%2BhD0%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:18,865 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 316068 bytes.
+Logger       2027-01-02 15:07:18,880 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-076-20270102-030000.gz?sv=2014-02-14&sr=b&sig=xdQyDpMbc74wq6wXyClZn0EYe9fvj473hGKaorjNeXU%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-076-20270102-030000.xml
+Logger       2027-01-02 15:07:18,885 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-087-20270102-030000.gz?sv=2014-02-14&sr=b&sig=g1tZOxTzQ%2BOHSDixU7eF79xx7vEgMmYnSsZsQKprHG4%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:18,886 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-049-20261101-032630.gz?sv=2014-02-14&sr=b&sig=nk62hfavztgas1WUxoMj0CN%2BmRh3wY1uBmhsOjKKMB4%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-049-20261101-032630.xml
+Logger       2027-01-02 15:07:18,892 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-089-20270102-030000.gz?sv=2014-02-14&sr=b&sig=kVQ2AV339B0OsldKs%2BA%2FdjXPEGkh1jwLxRXgMu7Nyuc%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:18,976 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 390162 bytes.
+Logger       2027-01-02 15:07:18,990 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-068-20270102-030000.gz?sv=2014-02-14&sr=b&sig=s1BYNDXu6iXXi411R8qDbmAMV6TqV1PEfFCfI0D%2F4Ms%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-068-20270102-030000.xml
+Logger       2027-01-02 15:07:19,018 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-091-20270102-030000.gz?sv=2014-02-14&sr=b&sig=GQxhSqTIrTqPrA1I8g%2BrPhKOl9owA%2F5B9EZr83REjwQ%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:19,018 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 419443 bytes.
+Logger       2027-01-02 15:07:19,032 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-065-20270102-030000.gz?sv=2014-02-14&sr=b&sig=XFX3Vl2oiXhzRmzZ2UM9XzStBCMdNcnPQon1M5wpGOk%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-065-20270102-030000.xml
+Logger       2027-01-02 15:07:19,037 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-092-20270102-030000.gz?sv=2014-02-14&sr=b&sig=huan5P7QBmABqSWUS2PJP5uo4llAcywDKIeX27YiqIM%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:19,833 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-002-20270102-001011.gz (in-memory)
+Logger       2027-01-02 15:07:19,835 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-003-20270102-001010.gz (in-memory)
+Logger       2027-01-02 15:07:19,836 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-004-20270102-001000.gz (in-memory)
+Logger       2027-01-02 15:07:19,838 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-005-20270102-001019.gz (in-memory)
+Logger       2027-01-02 15:07:19,839 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-008-20270102-001018.gz (in-memory)
+Logger       2027-01-02 15:07:19,844 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-001-20270102-080012.gz (in-memory)
+Logger       2027-01-02 15:07:19,845 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-001-20270102-110501.gz (in-memory)
+Logger       2027-01-02 15:07:19,846 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-001-20270102-140502.gz (in-memory)
+Logger       2027-01-02 15:07:19,848 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-003-20270102-080018.gz (in-memory)
+Logger       2027-01-02 15:07:19,849 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-003-20270102-110501.gz (in-memory)
+Logger       2027-01-02 15:07:19,855 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-002-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:19,856 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-003-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:19,857 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-006-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:19,858 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-007-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:19,859 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-010-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:19,866 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-001-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:19,867 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-004-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:19,868 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-005-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:19,870 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-007-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:19,871 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-008-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:20,045 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 354674 bytes.
+Logger       2027-01-02 15:07:20,058 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-089-20270102-030000.gz?sv=2014-02-14&sr=b&sig=kVQ2AV339B0OsldKs%2BA%2FdjXPEGkh1jwLxRXgMu7Nyuc%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-089-20270102-030000.xml
+Logger       2027-01-02 15:07:20,065 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-095-20270102-030000.gz?sv=2014-02-14&sr=b&sig=gJ1G0DbxYMYln9cmrmfBONhM6JlEd1IrqgCNGaXmeyE%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:20,066 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 334922 bytes.
+Logger       2027-01-02 15:07:20,075 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-083-20270102-030000.gz?sv=2014-02-14&sr=b&sig=StacgfBeU6%2B9CJmCxRD27X99HLARmoYtDo6hsi1%2BhD0%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-083-20270102-030000.xml
+Logger       2027-01-02 15:07:20,080 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-096-20270102-030000.gz?sv=2014-02-14&sr=b&sig=V%2FFuZkMbEEhPCipnugvZDqgMI1H5wURI1HU8Y5w%2B29w%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:20,097 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 422840 bytes.
+Logger       2027-01-02 15:07:20,111 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-087-20270102-030000.gz?sv=2014-02-14&sr=b&sig=g1tZOxTzQ%2BOHSDixU7eF79xx7vEgMmYnSsZsQKprHG4%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-087-20270102-030000.xml
+Logger       2027-01-02 15:07:20,116 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-097-20270102-030000.gz?sv=2014-02-14&sr=b&sig=RiIdHw0084KNux2kgopjgzyb1mSVNa9icPcR2Wg%2BeO8%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:20,199 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-001-20270102-001019.gz (in-memory)
+Logger       2027-01-02 15:07:20,201 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 462892 bytes.
+Logger       2027-01-02 15:07:20,201 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-001-20270102-121501.gz (in-memory)
+Logger       2027-01-02 15:07:20,203 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-002-20270102-001008.gz (in-memory)
+Logger       2027-01-02 15:07:20,206 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-002-20270102-121500.gz (in-memory)
+Logger       2027-01-02 15:07:20,208 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-003-20270102-001015.gz (in-memory)
+Logger       2027-01-02 15:07:20,211 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290058140886-001-003-20270102-060006.gz (in-memory)
+Logger       2027-01-02 15:07:20,212 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 344583 bytes.
+Logger       2027-01-02 15:07:20,223 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-091-20270102-030000.gz?sv=2014-02-14&sr=b&sig=GQxhSqTIrTqPrA1I8g%2BrPhKOl9owA%2F5B9EZr83REjwQ%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-091-20270102-030000.xml
+Logger       2027-01-02 15:07:20,229 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-098-20270102-030000.gz?sv=2014-02-14&sr=b&sig=lEasKqtET9VQ%2F2v1tBdNFaYP%2BOqdnqCn0Ca70hKoUVA%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:20,230 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-092-20270102-030000.gz?sv=2014-02-14&sr=b&sig=huan5P7QBmABqSWUS2PJP5uo4llAcywDKIeX27YiqIM%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-092-20270102-030000.xml
+Logger       2027-01-02 15:07:20,241 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-105-20270102-030000.gz?sv=2014-02-14&sr=b&sig=ipQlA0X%2FiShWHLHlxGKjErejlsX6B0Eik0%2FvP9ilVDI%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:21,112 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 325827 bytes.
+Logger       2027-01-02 15:07:21,121 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-096-20270102-030000.gz?sv=2014-02-14&sr=b&sig=V%2FFuZkMbEEhPCipnugvZDqgMI1H5wURI1HU8Y5w%2B29w%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-096-20270102-030000.xml
+Logger       2027-01-02 15:07:21,128 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-110-20270102-030000.gz?sv=2014-02-14&sr=b&sig=OnWopn%2BIhXh329Eb9sUYPm7MKvidw1BKuPQ4DdNLEiQ%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:21,131 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 404924 bytes.
+Logger       2027-01-02 15:07:21,142 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-095-20270102-030000.gz?sv=2014-02-14&sr=b&sig=gJ1G0DbxYMYln9cmrmfBONhM6JlEd1IrqgCNGaXmeyE%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-095-20270102-030000.xml
+Logger       2027-01-02 15:07:21,150 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-113-20270102-030000.gz?sv=2014-02-14&sr=b&sig=n%2BlgXNF4HZpULLZcwkxOeqkg9xDciP5T85s0TsQ4zds%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:21,394 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 410735 bytes.
+Logger       2027-01-02 15:07:21,407 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-097-20270102-030000.gz?sv=2014-02-14&sr=b&sig=RiIdHw0084KNux2kgopjgzyb1mSVNa9icPcR2Wg%2BeO8%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-097-20270102-030000.xml
+Logger       2027-01-02 15:07:21,414 DEBUG    [Thread-1 (_run)] logger.py:debug Processing https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-114-20270102-030000.gz?sv=2014-02-14&sr=b&sig=N0gRNh8CPi604U%2BucelBJFGgo8kXuD1KkMsHF88PF84%3D&se=2027-01-02T15%3A32%3A19Z&sp=r (in-memory)
+Logger       2027-01-02 15:07:21,418 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 372447 bytes.
+Logger       2027-01-02 15:07:21,428 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-105-20270102-030000.gz?sv=2014-02-14&sr=b&sig=ipQlA0X%2FiShWHLHlxGKjErejlsX6B0Eik0%2FvP9ilVDI%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-105-20270102-030000.xml
+Logger       2027-01-02 15:07:21,438 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 380524 bytes.
+Logger       2027-01-02 15:07:21,451 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-098-20270102-030000.gz?sv=2014-02-14&sr=b&sig=lEasKqtET9VQ%2F2v1tBdNFaYP%2BOqdnqCn0Ca70hKoUVA%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-098-20270102-030000.xml
+Logger       2027-01-02 15:07:22,173 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 356399 bytes.
+Logger       2027-01-02 15:07:22,186 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-110-20270102-030000.gz?sv=2014-02-14&sr=b&sig=OnWopn%2BIhXh329Eb9sUYPm7MKvidw1BKuPQ4DdNLEiQ%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-110-20270102-030000.xml
+Logger       2027-01-02 15:07:22,365 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 366307 bytes.
+Logger       2027-01-02 15:07:22,374 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-113-20270102-030000.gz?sv=2014-02-14&sr=b&sig=n%2BlgXNF4HZpULLZcwkxOeqkg9xDciP5T85s0TsQ4zds%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-113-20270102-030000.xml
+Logger       2027-01-02 15:07:22,552 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 414394 bytes.
+Logger       2027-01-02 15:07:22,562 DEBUG    [Thread-1 (_run)] logger.py:debug Saved https://pricesprodpublic.blob.core.windows.net/pricefull/PriceFull7290027600007-002-114-20270102-030000.gz?sv=2014-02-14&sr=b&sig=N0gRNh8CPi604U%2BucelBJFGgo8kXuD1KkMsHF88PF84%3D&se=2027-01-02T15%3A32%3A19Z&sp=r to /tmp/tmp53r79bff/f/Shufersal/PriceFull7290027600007-002-114-20270102-030000.xml
+Logger       2027-01-02 15:07:24,910 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 433098 bytes.
+Logger       2027-01-02 15:07:24,926 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-001-20270102-110501.xml
+Logger       2027-01-02 15:07:24,926 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-001-20270102-110501.gz
+Logger       2027-01-02 15:07:24,931 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290103152017-001-003-20270102-140501.gz (in-memory)
+Logger       2027-01-02 15:07:25,092 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 506116 bytes.
+Logger       2027-01-02 15:07:25,094 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 528817 bytes.
+Logger       2027-01-02 15:07:25,111 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 505064 bytes.
+Logger       2027-01-02 15:07:25,125 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-004-20270102-004031.xml
+Logger       2027-01-02 15:07:25,126 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-004-20270102-004031.gz
+Logger       2027-01-02 15:07:25,131 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290803800003-000-009-20270102-004031.gz (in-memory)
+Logger       2027-01-02 15:07:25,131 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-007-20270102-004031.xml
+Logger       2027-01-02 15:07:25,132 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-007-20270102-004031.gz
+Logger       2027-01-02 15:07:25,132 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-003-20270102-080018.xml
+Logger       2027-01-02 15:07:25,132 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-003-20270102-080018.gz
+Logger       2027-01-02 15:07:25,207 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 461867 bytes.
+Logger       2027-01-02 15:07:25,222 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-003-20270102-110501.xml
+Logger       2027-01-02 15:07:25,222 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-003-20270102-110501.gz
+Logger       2027-01-02 15:07:25,591 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 528946 bytes.
+Logger       2027-01-02 15:07:25,614 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-005-20270102-004031.xml
+Logger       2027-01-02 15:07:25,614 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-005-20270102-004031.gz
+Logger       2027-01-02 15:07:25,726 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 555402 bytes.
+Logger       2027-01-02 15:07:25,746 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-010-20270102-004004.xml
+Logger       2027-01-02 15:07:25,746 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-010-20270102-004004.gz
+Logger       2027-01-02 15:07:25,751 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290873255550-000-012-20270102-004004.gz (in-memory)
+Logger       2027-01-02 15:07:25,935 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 496272 bytes.
+Logger       2027-01-02 15:07:25,950 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-001-20270102-004031.xml
+Logger       2027-01-02 15:07:25,950 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-001-20270102-004031.gz
+Logger       2027-01-02 15:07:26,041 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 451354 bytes.
+Logger       2027-01-02 15:07:26,055 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-001-20270102-080012.xml
+Logger       2027-01-02 15:07:26,055 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-001-20270102-080012.gz
+Logger       2027-01-02 15:07:26,113 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 805751 bytes.
+Logger       2027-01-02 15:07:26,148 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-006-20270102-004004.xml
+Logger       2027-01-02 15:07:26,149 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-006-20270102-004004.gz
+Logger       2027-01-02 15:07:26,257 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 931827 bytes.
+Logger       2027-01-02 15:07:26,283 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-003-20270102-001010.xml
+Logger       2027-01-02 15:07:26,284 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-003-20270102-001010.gz
+Logger       2027-01-02 15:07:26,288 DEBUG    [Thread-1 (_run)] logger.py:debug Start persisting file PriceFull7290785400000-001-010-20270102-001001.gz (in-memory)
+Logger       2027-01-02 15:07:26,428 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 1038865 bytes.
+Logger       2027-01-02 15:07:26,440 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 1077024 bytes.
+Logger       2027-01-02 15:07:26,472 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-008-20270102-001018.xml
+Logger       2027-01-02 15:07:26,473 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-008-20270102-001018.gz
+Logger       2027-01-02 15:07:26,489 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-002-20270102-001011.xml
+Logger       2027-01-02 15:07:26,490 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-002-20270102-001011.gz
+Logger       2027-01-02 15:07:26,528 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 1086551 bytes.
+Logger       2027-01-02 15:07:26,565 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-002-20270102-004004.xml
+Logger       2027-01-02 15:07:26,566 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-002-20270102-004004.gz
+Logger       2027-01-02 15:07:26,592 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 1040807 bytes.
+Logger       2027-01-02 15:07:26,601 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 481961 bytes.
+Logger       2027-01-02 15:07:26,611 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-001-20270102-140502.xml
+Logger       2027-01-02 15:07:26,611 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-001-20270102-140502.gz
+Logger       2027-01-02 15:07:26,613 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 390485 bytes.
+Logger       2027-01-02 15:07:26,623 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-008-20270102-004031.xml
+Logger       2027-01-02 15:07:26,624 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-008-20270102-004031.gz
+Logger       2027-01-02 15:07:26,629 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-001-20270102-121501.xml
+Logger       2027-01-02 15:07:26,630 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-001-20270102-121501.gz
+Logger       2027-01-02 15:07:26,715 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 996782 bytes.
+Logger       2027-01-02 15:07:26,742 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-003-20270102-004004.xml
+Logger       2027-01-02 15:07:26,742 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-003-20270102-004004.gz
+Logger       2027-01-02 15:07:26,921 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 1103545 bytes.
+Logger       2027-01-02 15:07:26,943 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 554532 bytes.
+Logger       2027-01-02 15:07:26,954 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-005-20270102-001019.xml
+Logger       2027-01-02 15:07:26,954 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-005-20270102-001019.gz
+Logger       2027-01-02 15:07:26,961 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-003-20270102-001015.xml
+Logger       2027-01-02 15:07:26,961 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-003-20270102-001015.gz
+Logger       2027-01-02 15:07:27,078 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 566269 bytes.
+Logger       2027-01-02 15:07:27,095 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-003-20270102-060006.xml
+Logger       2027-01-02 15:07:27,095 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-003-20270102-060006.gz
+Logger       2027-01-02 15:07:27,421 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 943578 bytes.
+Logger       2027-01-02 15:07:27,449 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-007-20270102-004004.xml
+Logger       2027-01-02 15:07:27,449 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-007-20270102-004004.gz
+shufersal 10982 raw products
+Logger       2027-01-02 15:07:27,685 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 886242 bytes.
+Logger       2027-01-02 15:07:27,704 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-002-20270102-001008.xml
+Logger       2027-01-02 15:07:27,704 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-002-20270102-001008.gz
+Logger       2027-01-02 15:07:27,782 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 948088 bytes.
+Logger       2027-01-02 15:07:27,802 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-004-20270102-001000.xml
+Logger       2027-01-02 15:07:27,803 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-004-20270102-001000.gz
+Logger       2027-01-02 15:07:28,087 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:28,092 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:28,092 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com/MainIO_Hok.aspx?_=7290058173198&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:28,216 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 883411 bytes.
+Logger       2027-01-02 15:07:28,238 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-002-20270102-121500.xml
+Logger       2027-01-02 15:07:28,238 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-002-20270102-121500.gz
+Logger       2027-01-02 15:07:29,444 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 473082 bytes.
+Logger       2027-01-02 15:07:29,457 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmp8i0lm5rl/f/Osherad/PriceFull7290103152017-001-003-20270102-140501.xml
+Logger       2027-01-02 15:07:29,457 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290103152017-001-003-20270102-140501.gz
+Logger       2027-01-02 15:07:29,706 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 504353 bytes.
+Logger       2027-01-02 15:07:29,723 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpsj931jm5/f/Yohananof/PriceFull7290803800003-000-009-20270102-004031.xml
+Logger       2027-01-02 15:07:29,723 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290803800003-000-009-20270102-004031.gz
+Logger       2027-01-02 15:07:30,404 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 982743 bytes.
+Logger       2027-01-02 15:07:30,440 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpvsoy1s2t/f/RamiLevy/PriceFull7290058140886-001-001-20270102-001019.xml
+Logger       2027-01-02 15:07:30,440 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290058140886-001-001-20270102-001019.gz
+Logger       2027-01-02 15:07:30,703 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-089-20270102-055530.GZ (in-memory)
+Logger       2027-01-02 15:07:30,703 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-089-20270102-055530.GZ, body=None
+Logger       2027-01-02 15:07:30,706 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-043-20270102-045538.GZ (in-memory)
+Logger       2027-01-02 15:07:30,708 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-043-20270102-045538.GZ, body=None
+Logger       2027-01-02 15:07:30,711 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-042-20270102-045538.GZ (in-memory)
+Logger       2027-01-02 15:07:30,712 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-042-20270102-045538.GZ, body=None
+Logger       2027-01-02 15:07:30,714 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-041-20270102-045538.GZ (in-memory)
+Logger       2027-01-02 15:07:30,715 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-041-20270102-045538.GZ, body=None
+Logger       2027-01-02 15:07:30,784 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-040-20270102-045538.GZ (in-memory)
+Logger       2027-01-02 15:07:30,785 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-040-20270102-045538.GZ, body=None
+osherad 7113 raw products
+Logger       2027-01-02 15:07:31,165 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:31,183 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 638484 bytes.
+Logger       2027-01-02 15:07:31,202 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpq1hwxpq1/f/Keshet/PriceFull7290785400000-001-010-20270102-001001.xml
+Logger       2027-01-02 15:07:31,202 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290785400000-001-010-20270102-001001.gz
+Logger       2027-01-02 15:07:31,806 DEBUG    [Thread-1 (_run)] logger.py:debug File size is 910923 bytes.
+Logger       2027-01-02 15:07:31,849 DEBUG    [Thread-1 (_run)] logger.py:debug Saved  to /tmp/tmpwsvr1rpe/f/TivTaam/PriceFull7290873255550-000-012-20270102-004004.xml
+Logger       2027-01-02 15:07:31,849 DEBUG    [Thread-1 (_run)] logger.py:debug Done persisting file PriceFull7290873255550-000-012-20270102-004004.gz
+Logger       2027-01-02 15:07:32,007 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-041-20270102-045538.GZ'}]
+Logger       2027-01-02 15:07:32,021 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-089-20270102-055530.GZ'}]
+Logger       2027-01-02 15:07:32,044 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-042-20270102-045538.GZ'}]
+Logger       2027-01-02 15:07:32,057 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-043-20270102-045538.GZ'}]
+Logger       2027-01-02 15:07:32,126 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-040-20270102-045538.GZ'}]
+yohananof 13975 raw products
+Logger       2027-01-02 15:07:33,664 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-041-20270102-045538.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-041-20270102-045538
+Logger       2027-01-02 15:07:33,677 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-039-20270102-045538.GZ (in-memory)
+Logger       2027-01-02 15:07:33,678 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-039-20270102-045538.GZ, body=None
+Logger       2027-01-02 15:07:33,721 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-043-20270102-045538.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-043-20270102-045538
+Logger       2027-01-02 15:07:33,936 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-042-20270102-045538.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-042-20270102-045538
+Logger       2027-01-02 15:07:34,103 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-089-20270102-055530.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-089-20270102-055530
+Logger       2027-01-02 15:07:34,155 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file Stores7290103152017-000-20261227-153538.xml (in-memory)
+Logger       2027-01-02 15:07:34,169 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:34,337 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-040-20270102-045538.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-040-20270102-045538
+ramilevy 14549 raw products
+Logger       2027-01-02 15:07:34,977 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ZolVebegadol.binaprojects.com/Download/PriceFull7290058173198-000-039-20270102-045538.GZ'}]
+Logger       2027-01-02 15:07:35,599 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:35,607 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:35,607 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com/MainIO_Hok.aspx?_=7290058156016&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+keshet 23999 raw products
+Logger       2027-01-02 15:07:36,400 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://zolvebegadol.binaprojects.com//Download.aspx?FileNm=PriceFull7290058173198-000-039-20270102-045538.GZ to /tmp/tmp3icq6cff/f/ZolVeBegadol/PriceFull7290058173198-000-039-20270102-045538
+Logger       2027-01-02 15:07:36,886 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:37,143 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpkwv3i5ec/f/Osherad/Stores7290103152017-000-20261227-153538.xml
+Logger       2027-01-02 15:07:37,143 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file Stores7290103152017-000-20261227-153538.xml
+Logger       2027-01-02 15:07:37,218 WARNING  [Thread-9 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:37,224 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:37,224 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com/MainIO_Hok.aspx?_=7290058108879&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:37,537 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-001-20270102-001003.gz (in-memory)
+Logger       2027-01-02 15:07:37,539 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-002-20270102-001002.gz (in-memory)
+Logger       2027-01-02 15:07:37,541 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-004-20270102-001014.gz (in-memory)
+Logger       2027-01-02 15:07:37,543 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-004-20270102-102531.gz (in-memory)
+Logger       2027-01-02 15:07:37,545 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-005-20270102-001016.gz (in-memory)
+zolvebegadol 10754 raw products
+Logger       2027-01-02 15:07:38,033 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-149-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:38,033 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-149-20270102-072949.GZ, body=None
+Logger       2027-01-02 15:07:38,036 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-147-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:38,036 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-147-20270102-072949.GZ, body=None
+Logger       2027-01-02 15:07:38,039 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-138-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:38,039 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-138-20270102-072949.GZ, body=None
+Logger       2027-01-02 15:07:38,041 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-135-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:38,042 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-135-20270102-072949.GZ, body=None
+Logger       2027-01-02 15:07:38,044 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-134-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:38,044 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-134-20270102-072949.GZ, body=None
+tivtaam 28238 raw products
+Logger       2027-01-02 15:07:38,247 WARNING  [Thread-9 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:38,252 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:38,252 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com/MainIO_Hok.aspx?_=7290058148776&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:39,192 WARNING  [Thread-5 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:39,197 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:39,197 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://www.citymarket-shops.co.il/?d=&s=&t=1&f=1, body=None
+Logger       2027-01-02 15:07:39,327 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-138-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:39,338 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-340-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:39,338 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-340-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:39,340 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-339-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:39,340 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-339-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:39,342 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-147-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:39,342 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-338-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:39,343 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-338-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:39,345 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-336-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:39,345 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-336-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:39,346 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-135-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:39,348 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-334-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:39,349 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-334-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:39,351 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-149-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:39,353 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-134-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:39,859 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-001-20270102-001018.gz (in-memory)
+Logger       2027-01-02 15:07:39,860 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-002-20270102-001007.gz (in-memory)
+Logger       2027-01-02 15:07:39,862 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-003-20270102-001009.gz (in-memory)
+Logger       2027-01-02 15:07:39,863 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-004-20270102-001007.gz (in-memory)
+Logger       2027-01-02 15:07:39,865 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-005-20270102-001019.gz (in-memory)
+Logger       2027-01-02 15:07:40,195 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-147-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-147-20270102-072949
+Logger       2027-01-02 15:07:40,199 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-133-20270102-072949.GZ (in-memory)
+Logger       2027-01-02 15:07:40,199 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-133-20270102-072949.GZ, body=None
+Logger       2027-01-02 15:07:40,202 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-135-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-135-20270102-072949
+Logger       2027-01-02 15:07:40,427 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-134-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-134-20270102-072949
+Logger       2027-01-02 15:07:40,611 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-138-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-138-20270102-072949
+Logger       2027-01-02 15:07:40,635 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-336-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:40,656 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-340-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:40,660 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-334-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:40,666 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-339-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:40,668 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-338-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:40,934 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-149-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-149-20270102-072949
+Logger       2027-01-02 15:07:41,462 DEBUG    [Thread-5 (_run)] logger.py:debug Found spath: [{'SPath': 'https://supersapir.binaprojects.com/Download/PriceFull7290058156016-012-133-20270102-072949.GZ'}]
+Logger       2027-01-02 15:07:41,588 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-319-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:41,589 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-319-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:41,592 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-313-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:41,593 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-313-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:41,595 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-312-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:41,595 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-312-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:41,597 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-311-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:41,598 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-311-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:41,599 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-309-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:41,600 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-309-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:41,651 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-339-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-339-20270102-045812
+Logger       2027-01-02 15:07:41,655 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-200-20270102-045812.GZ (in-memory)
+Logger       2027-01-02 15:07:41,656 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-200-20270102-045812.GZ, body=None
+Logger       2027-01-02 15:07:41,687 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-338-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-338-20270102-045812
+Logger       2027-01-02 15:07:41,756 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 381545 bytes.
+Logger       2027-01-02 15:07:41,768 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-005-20270102-001016.xml
+Logger       2027-01-02 15:07:41,768 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-005-20270102-001016.gz
+Logger       2027-01-02 15:07:41,772 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7290876100000-001-006-20270102-001013.gz (in-memory)
+Logger       2027-01-02 15:07:41,896 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-340-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-340-20270102-045812
+Logger       2027-01-02 15:07:41,901 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-336-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-336-20270102-045812
+Logger       2027-01-02 15:07:41,907 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-334-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-334-20270102-045812
+Logger       2027-01-02 15:07:42,648 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 555125 bytes.
+Logger       2027-01-02 15:07:42,669 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-004-20270102-102531.xml
+Logger       2027-01-02 15:07:42,670 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-004-20270102-102531.gz
+Logger       2027-01-02 15:07:42,731 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://www.citymarket-shops.co.il/?d=&s=&t=1&f=1&p=1, body=None
+Logger       2027-01-02 15:07:42,803 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-312-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:42,848 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-319-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:42,856 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-313-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:42,893 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://kingstore.binaprojects.com/Download/PriceFull7290058108879-000-200-20270102-045812.GZ'}]
+Logger       2027-01-02 15:07:42,897 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://supersapir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058156016-012-133-20270102-072949.GZ to /tmp/tmpcn1kozas/f/SuperSapir/PriceFull7290058156016-012-133-20270102-072949
+Logger       2027-01-02 15:07:42,898 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-309-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:42,900 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-311-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:43,208 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 555864 bytes.
+Logger       2027-01-02 15:07:43,213 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 723739 bytes.
+Logger       2027-01-02 15:07:43,228 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-004-20270102-001014.xml
+Logger       2027-01-02 15:07:43,228 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-004-20270102-001014.gz
+Logger       2027-01-02 15:07:43,237 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-001-20270102-001003.xml
+Logger       2027-01-02 15:07:43,237 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-001-20270102-001003.gz
+supersapir 4807 raw products
+Logger       2027-01-02 15:07:43,341 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 691182 bytes.
+Logger       2027-01-02 15:07:43,358 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-002-20270102-001002.xml
+Logger       2027-01-02 15:07:43,358 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-002-20270102-001002.gz
+Logger       2027-01-02 15:07:43,451 WARNING  [Thread-9 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:43,456 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:43,456 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com/MainIO_Hok.aspx?_=7290058159628&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:43,897 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-319-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-319-20270102-065542
+Logger       2027-01-02 15:07:43,902 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-305-20270102-065542.GZ (in-memory)
+Logger       2027-01-02 15:07:43,903 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-305-20270102-065542.GZ, body=None
+Logger       2027-01-02 15:07:43,904 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-313-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-313-20270102-065542
+Logger       2027-01-02 15:07:44,161 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-309-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-309-20270102-065542
+Logger       2027-01-02 15:07:44,165 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-311-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-311-20270102-065542
+Logger       2027-01-02 15:07:44,174 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-312-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-312-20270102-065542
+Logger       2027-01-02 15:07:44,373 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://kingstore.binaprojects.com//Download.aspx?FileNm=PriceFull7290058108879-000-200-20270102-045812.GZ to /tmp/tmp5mz3un2e/f/KingStore/PriceFull7290058108879-000-200-20270102-045812
+kingstore 6193 raw products
+Logger       2027-01-02 15:07:45,127 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://shuk-hayir.binaprojects.com/Download/PriceFull7290058148776-000-305-20270102-065542.GZ'}]
+Logger       2027-01-02 15:07:45,192 WARNING  [Thread-5 (_run)] logger.py:warning No files to download for file files_types=['PRICE_FULL_FILE'],limit=None,store_id=None,when_date=None
+Logger       2027-01-02 15:07:45,200 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/e526856b-08c9-46c4-afe4-f57d853191dc (in-memory)
+Logger       2027-01-02 15:07:45,202 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/650ba6d3-5553-4527-b83b-58c1d65d06a4 (in-memory)
+Logger       2027-01-02 15:07:45,205 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/8937f4fd-b7f0-493a-8a54-5d5fe96f3db6 (in-memory)
+Logger       2027-01-02 15:07:45,207 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/25a7e339-f31c-4b2c-a913-acd510144f62 (in-memory)
+Logger       2027-01-02 15:07:45,209 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/1d527074-4859-4372-b3be-ff0feb5b844e (in-memory)
+Logger       2027-01-02 15:07:45,217 WARNING  [Thread-13 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:45,222 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:45,222 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com/MainIO_Hok.aspx?_=7290058134977&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:45,424 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 781074 bytes.
+Logger       2027-01-02 15:07:45,445 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-001-20270102-001018.xml
+Logger       2027-01-02 15:07:45,445 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-001-20270102-001018.gz
+Logger       2027-01-02 15:07:45,450 DEBUG    [Thread-5 (_run)] logger.py:debug Start persisting file PriceFull7291059100008-001-008-20270102-001018.gz (in-memory)
+Logger       2027-01-02 15:07:45,616 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 849657 bytes.
+Logger       2027-01-02 15:07:45,640 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-005-20270102-001019.xml
+Logger       2027-01-02 15:07:45,640 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-005-20270102-001019.gz
+Logger       2027-01-02 15:07:45,798 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-065-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:45,799 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-065-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:45,800 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-064-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:45,801 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-064-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:45,803 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-063-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:45,803 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-063-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:45,805 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-062-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:45,805 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-062-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:45,807 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-061-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:45,808 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-061-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:45,918 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1001024 bytes.
+Logger       2027-01-02 15:07:45,939 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-002-20270102-001007.xml
+Logger       2027-01-02 15:07:45,939 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-002-20270102-001007.gz
+Logger       2027-01-02 15:07:46,000 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1081419 bytes.
+Logger       2027-01-02 15:07:46,023 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-003-20270102-001009.xml
+Logger       2027-01-02 15:07:46,023 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-003-20270102-001009.gz
+Logger       2027-01-02 15:07:46,590 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1025666 bytes.
+Logger       2027-01-02 15:07:46,599 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 119119 bytes.
+Logger       2027-01-02 15:07:46,603 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/1d527074-4859-4372-b3be-ff0feb5b844e to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull7290000000003-000-006-20270102-004330.gz.xml.xml
+Logger       2027-01-02 15:07:46,609 DEBUG    [Thread-5 (_run)] logger.py:debug Processing http://www.citymarket-shops.co.il//downloadFile/c17700dc-035b-4b40-86d1-5456c466094f (in-memory)
+Logger       2027-01-02 15:07:46,613 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-004-20270102-001007.xml
+Logger       2027-01-02 15:07:46,614 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-004-20270102-001007.gz
+Logger       2027-01-02 15:07:46,722 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 164092 bytes.
+Logger       2027-01-02 15:07:46,728 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/e526856b-08c9-46c4-afe4-f57d853191dc to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull7290000000003-000-008-20270102-170545.gz.xml.xml
+Logger       2027-01-02 15:07:46,781 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://shuk-hayir.binaprojects.com//Download.aspx?FileNm=PriceFull7290058148776-000-305-20270102-065542.GZ to /tmp/tmp_88un8r1/f/ShukAhir/PriceFull7290058148776-000-305-20270102-065542
+Logger       2027-01-02 15:07:47,006 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 803731 bytes.
+Logger       2027-01-02 15:07:47,055 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/650ba6d3-5553-4527-b83b-58c1d65d06a4 to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull0000000000000-029-202701021335.xml.xml
+Logger       2027-01-02 15:07:47,062 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 912129 bytes.
+Logger       2027-01-02 15:07:47,065 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-065-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:47,095 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/8937f4fd-b7f0-493a-8a54-5d5fe96f3db6 to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull7290000000003-035-202701020054.xml.xml
+Logger       2027-01-02 15:07:47,151 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-062-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:47,165 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-063-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:47,173 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-061-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:47,175 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-064-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:47,276 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1037140 bytes.
+Logger       2027-01-02 15:07:47,282 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 550599 bytes.
+Logger       2027-01-02 15:07:47,305 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpps64iqa5/f/FreshMarketAndSuperDosh/PriceFull7290876100000-001-006-20270102-001013.xml
+Logger       2027-01-02 15:07:47,305 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7290876100000-001-006-20270102-001013.gz
+Logger       2027-01-02 15:07:47,312 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/25a7e339-f31c-4b2c-a913-acd510144f62 to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull7290000000003-024-202701020053.xml.xml
+shukhair 6921 raw products
+Logger       2027-01-02 15:07:47,565 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-042-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:47,566 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-042-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:47,568 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-039-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:47,569 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-039-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:47,571 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-038-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:47,572 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-038-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:47,574 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-037-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:47,574 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-037-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:47,577 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-036-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:47,577 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-036-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:47,760 WARNING  [Thread-13 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:47,766 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:47,766 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com/MainIO_Hok.aspx?_=7290875100001&wReshet=%D7%94%D7%9B%D7%9C&WFileType=4&WDate=&WStore=, body=None
+Logger       2027-01-02 15:07:48,220 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-063-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-063-20270102-035430
+Logger       2027-01-02 15:07:48,220 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-061-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-061-20270102-035430
+Logger       2027-01-02 15:07:48,229 DEBUG    [Thread-9 (_run)] logger.py:debug Processing http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-060-20270102-035430.GZ (in-memory)
+Logger       2027-01-02 15:07:48,235 DEBUG    [asyncio_5] logger.py:debug On a new Session requesting url: method=GET, url=http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-060-20270102-035430.GZ, body=None
+Logger       2027-01-02 15:07:48,320 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1067941 bytes.
+Logger       2027-01-02 15:07:48,352 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-065-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-065-20270102-035430
+Logger       2027-01-02 15:07:48,366 DEBUG    [Thread-5 (_run)] logger.py:debug Saved http://www.citymarket-shops.co.il//downloadFile/c17700dc-035b-4b40-86d1-5456c466094f to /tmp/tmps7xxcf7o/f/CityMarketShops/PriceFull7290000000003-001-202701020053.xml.xml
+Logger       2027-01-02 15:07:48,401 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-064-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-064-20270102-035430
+Logger       2027-01-02 15:07:48,411 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-062-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-062-20270102-035430
+Logger       2027-01-02 15:07:48,828 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-038-20270102-065945.GZ'}]
+Logger       2027-01-02 15:07:48,842 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-039-20270102-065945.GZ'}]
+Logger       2027-01-02 15:07:48,853 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-037-20270102-065945.GZ'}]
+Logger       2027-01-02 15:07:48,859 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-042-20270102-065945.GZ'}]
+Logger       2027-01-02 15:07:48,861 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-036-20270102-065945.GZ'}]
+freshmarket 14056 raw products
+Logger       2027-01-02 15:07:49,517 DEBUG    [Thread-9 (_run)] logger.py:debug Found spath: [{'SPath': 'https://Maayan2000.binaprojects.com/Download/PriceFull7290058159628-000-060-20270102-035430.GZ'}]
+Logger       2027-01-02 15:07:49,905 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-038-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-038-20270102-065945
+Logger       2027-01-02 15:07:49,913 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-034-20270102-065945.GZ (in-memory)
+Logger       2027-01-02 15:07:49,913 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-034-20270102-065945.GZ, body=None
+Logger       2027-01-02 15:07:49,977 WARNING  [Thread-9 (_run)] logger.py:warning scraper CITY_MARKET_KIRYATGAT is not stable, pass_expiration_date: 2027-03-01, datetime.now(): 2027-01-02
+Logger       2027-01-02 15:07:49,983 DEBUG    [asyncio_0] logger.py:debug Didn't find cookie file
+Logger       2027-01-02 15:07:49,983 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=https://wm-gateway.wolt.com/isr-prices/public/v1/2027-01-02.html, body=None
+Logger       2027-01-02 15:07:50,045 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-039-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-039-20270102-065945
+Logger       2027-01-02 15:07:50,095 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-037-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-037-20270102-065945
+Logger       2027-01-02 15:07:50,098 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-036-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-036-20270102-065945
+Logger       2027-01-02 15:07:50,285 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-042-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-042-20270102-065945
+Logger       2027-01-02 15:07:50,337 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-068-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:50,338 DEBUG    [asyncio_0] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-068-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:50,340 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-001-066-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:50,341 DEBUG    [asyncio_1] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-001-066-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:50,345 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-065-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:50,345 DEBUG    [asyncio_2] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-065-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:50,347 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-063-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:50,348 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-063-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:50,350 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-062-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:50,350 DEBUG    [asyncio_4] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-062-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:50,618 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-046-20270102-000025.gz (in-memory)
+Logger       2027-01-02 15:07:50,621 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-045-20270102-000024.gz (in-memory)
+Logger       2027-01-02 15:07:50,625 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-044-20270102-000025.gz (in-memory)
+Logger       2027-01-02 15:07:50,627 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-043-20270102-000059.gz (in-memory)
+Logger       2027-01-02 15:07:50,630 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-042-20270102-000042.gz (in-memory)
+Logger       2027-01-02 15:07:50,786 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 155 bytes.
+Logger       2027-01-02 15:07:50,787 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-044-20270102-000025.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-044-20270102-000025.xml
+Logger       2027-01-02 15:07:50,794 DEBUG    [Thread-9 (_run)] logger.py:debug Processing https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-041-20270102-000059.gz (in-memory)
+Logger       2027-01-02 15:07:50,915 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 156 bytes.
+Logger       2027-01-02 15:07:50,916 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-046-20270102-000025.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-046-20270102-000025.xml
+Logger       2027-01-02 15:07:50,964 DEBUG    [Thread-9 (_run)] logger.py:debug Saved http://maayan2000.binaprojects.com//Download.aspx?FileNm=PriceFull7290058159628-000-060-20270102-035430.GZ to /tmp/tmpyj2v68zb/f/Maayan2000/PriceFull7290058159628-000-060-20270102-035430
+Logger       2027-01-02 15:07:51,045 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 156 bytes.
+Logger       2027-01-02 15:07:51,045 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-041-20270102-000059.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-041-20270102-000059.xml
+Logger       2027-01-02 15:07:51,056 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 155 bytes.
+Logger       2027-01-02 15:07:51,057 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-042-20270102-000042.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-042-20270102-000042.xml
+Logger       2027-01-02 15:07:51,072 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 155 bytes.
+Logger       2027-01-02 15:07:51,073 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-045-20270102-000024.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-045-20270102-000024.xml
+Logger       2027-01-02 15:07:51,220 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://ShefaBirkatHashem.binaprojects.com/Download/PriceFull7290058134977-000-034-20270102-065945.GZ'}]
+maayan 6485 raw products
+Logger       2027-01-02 15:07:51,596 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-002-063-20270102-045838.GZ'}]
+Logger       2027-01-02 15:07:51,600 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-002-062-20270102-045838.GZ'}]
+Logger       2027-01-02 15:07:51,608 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-002-065-20270102-045838.GZ'}]
+Logger       2027-01-02 15:07:51,623 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-002-068-20270102-045838.GZ'}]
+Logger       2027-01-02 15:07:51,629 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-001-066-20270102-045838.GZ'}]
+Logger       2027-01-02 15:07:51,692 DEBUG    [Thread-9 (_run)] logger.py:debug File size is 383246 bytes.
+Logger       2027-01-02 15:07:51,695 DEBUG    [Thread-5 (_run)] logger.py:debug File size is 1010699 bytes.
+Logger       2027-01-02 15:07:51,706 DEBUG    [Thread-9 (_run)] logger.py:debug Saved https://wm-gateway.wolt.com/isr-prices/public/v1/download/2027-01-02/PriceFull7290058249350-000-043-20270102-000059.gz to /tmp/tmpmqie3log/f/Wolt/PriceFull7290058249350-000-043-20270102-000059.xml
+Logger       2027-01-02 15:07:51,737 DEBUG    [Thread-5 (_run)] logger.py:debug Saved  to /tmp/tmpau1y9igz/f/Polizer/PriceFull7291059100008-001-008-20270102-001018.xml
+Logger       2027-01-02 15:07:51,738 DEBUG    [Thread-5 (_run)] logger.py:debug Done persisting file PriceFull7291059100008-001-008-20270102-001018.gz
+woltmarket 6105 raw products
+Logger       2027-01-02 15:07:52,461 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://shefabirkathashem.binaprojects.com//Download.aspx?FileNm=PriceFull7290058134977-000-034-20270102-065945.GZ to /tmp/tmp4v8kfezm/f/ShefaBarcartAshem/PriceFull7290058134977-000-034-20270102-065945
+Logger       2027-01-02 15:07:53,232 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-062-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-002-062-20270102-045838
+Logger       2027-01-02 15:07:53,238 DEBUG    [Thread-13 (_run)] logger.py:debug Processing http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-061-20270102-045838.GZ (in-memory)
+Logger       2027-01-02 15:07:53,239 DEBUG    [asyncio_3] logger.py:debug On a new Session requesting url: method=GET, url=http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-061-20270102-045838.GZ, body=None
+Logger       2027-01-02 15:07:53,260 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-068-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-002-068-20270102-045838
+Logger       2027-01-02 15:07:53,317 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-063-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-002-063-20270102-045838
+Logger       2027-01-02 15:07:53,324 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-065-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-002-065-20270102-045838
+Logger       2027-01-02 15:07:53,343 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-001-066-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-001-066-20270102-045838
+shefa 6625 raw products
+Logger       2027-01-02 15:07:54,516 DEBUG    [Thread-13 (_run)] logger.py:debug Found spath: [{'SPath': 'https://superbareket.binaprojects.com/Download/PriceFull7290875100001-002-061-20270102-045838.GZ'}]
+citymarket 59156 raw products
+Logger       2027-01-02 15:07:55,707 DEBUG    [Thread-13 (_run)] logger.py:debug Saved http://superbareket.binaprojects.com//Download.aspx?FileNm=PriceFull7290875100001-002-061-20270102-045838.GZ to /tmp/tmpzysqufcp/f/Bareket/PriceFull7290875100001-002-061-20270102-045838
+politzer 21965 raw products
+bareket 9217 raw products
+shufersal 138 products
+yohananof 142 products
+ramilevy 141 products
+keshet 141 products
+osherad 113 products
+zolvebegadol 137 products
+tivtaam 141 products
+supersapir 124 products
+kingstore 124 products
+shukhair 135 products
+freshmarket 140 products
+maayan 126 products
+woltmarket 114 products
+shefa 127 products
+politzer 139 products
+citymarket 111 products
+bareket 138 products
+updated 17 of 17
