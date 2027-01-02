@@ -3,7 +3,7 @@
 import datetime as dt, json, sys
 from zoneinfo import ZoneInfo
 TZ = ZoneInfo('Asia/Jerusalem')
-SLOTS = [(6, 30), (12, 0), (19, 50)]
+SLOTS = [(6, 30), (11, 40), (19, 30)]
 
 
 def due(now, updated):

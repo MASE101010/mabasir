@@ -1,8 +1,8 @@
 /* המנוע: סינון מתכונים, סל קניות, תכנון לפי תקציב. בלי DOM, כדי שאפשר יהיה לבדוק אוטומטית. */
 (function(root){
 var ING=root.ING, R_RAW=root.R_RAW, PH=root.PHOTOS||{};
-/* כמה תמונות למנה דומה: כל מתכון מקבל אחת קבועה */
-function photo(r){var l=PH[r.id]||PH[r.ph];if(!l)return r.id;var h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))>>>0;return l[h%l.length]}
+/* תמונה רק אם היא באמת של המנה. אין התאמה: מחרוזת ריקה, והמתכון מוצג בלי תמונה */
+function photo(r){var l=PH[r.id];if(!l)return '';var h=0;for(var i=0;i<r.id.length;i++)h=(h*31+r.id.charCodeAt(i))>>>0;return l[h%l.length]}
 var REC=R_RAW.map(function(r){
   var al={},av={};
   r.i.forEach(function(x){var g=ING[x[0]];g.f.split('').forEach(function(f){al[f]=1});if(g.a)av[g.a]=1});
@@ -76,7 +76,7 @@ function plan(p,n,budget,opts){
   var pool=REC.filter(function(r){return hardOk(r,p)});
   if(pool.length<Math.min(n,3)){var wide=REC.filter(function(r){return hardOk(r,p,true)});if(wide.length>pool.length){pool=wide;relaxed=true}}
   if(!pool.length)return {ids:[],relaxed:relaxed,pool:0};
-  var sc={};pool.forEach(function(r){sc[r.id]=score(r,p,opts.fav)+rnd()*2.4-(used.indexOf(r.id)>=0?4:0)});
+  var sc={};pool.forEach(function(r){sc[r.id]=score(r,p,opts.fav)+(r.img?.9:0)+rnd()*2.4-(used.indexOf(r.id)>=0?4:0)});
   /* ספרייה גדולה: בודקים לעומק את המתאימים ביותר ואת הזולים ביותר */
   var full=pool.length;
   if(pool.length>130){var by=pool.slice().sort(function(a,b){return sc[b.id]-sc[a.id]}),top=by.slice(0,80),rest=by.slice(80),mc={};
@@ -85,7 +85,7 @@ function plan(p,n,budget,opts){
   var costOf=function(ids){return cart(ids.map(function(i){return {id:i,mult:mult}}),p.pantry,p.chain,opts.live).total};
   var val=function(ids){
     var c=costOf(ids),v=0,cnt={},kinds={},fam={};
-    ids.forEach(function(i){cnt[i]=(cnt[i]||0)+1;v+=sc[i];var R=RB[i],k=R.k+R.c,f='f:'+R.fam,g='g:'+R.img;kinds[k]=(kinds[k]||0)+1;fam[f]=(fam[f]||0)+1;fam[g]=(fam[g]||0)+1});
+    ids.forEach(function(i){cnt[i]=(cnt[i]||0)+1;v+=sc[i];var R=RB[i],k=R.k+R.c,f='f:'+R.fam,g='g:'+R.img;kinds[k]=(kinds[k]||0)+1;fam[f]=(fam[f]||0)+1;if(R.img)fam[g]=(fam[g]||0)+1});
     for(var a in cnt)if(cnt[a]>1)v-=(cnt[a]-1)*9;
     for(var b in kinds)if(kinds[b]>1)v-=(kinds[b]-1)*.8;
     for(var e in fam)if(fam[e]>1)v-=(fam[e]-1)*3.5;

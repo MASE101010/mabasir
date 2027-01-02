@@ -114,3 +114,10 @@ input[type=range]{width:100%;height:44px;accent-color:var(--g);margin:0;backgrou
 @media(max-height:640px){h1{font-size:29px}.tag b{font-size:46px}.hi .txt0{padding-top:16px}.hi p{margin:6px 0 12px}.wait{min-height:150px}}
 @media(max-width:360px){.scroll{padding-inline:16px}.top,.whead,.foot{padding-inline:16px}.bleed,.cat,.photo,.chips.line{margin-inline:-16px}.bleed{width:calc(100% + 32px)}.btns{flex-wrap:wrap}.chain{font-size:15px}.money{gap:10px}.facts b{font-size:18px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* מתכון בלי תמונה */
+.np{display:flex;flex:none;background:var(--g);color:#fff;border-radius:3px;overflow:hidden}.np i{font:400 17px/1 Suez,serif;margin:auto 9px 8px}
+.np.k-dairy{background:var(--sky);color:var(--ink)}.np.k-chicken{background:var(--y);color:var(--ink)}.np.k-meat{background:#8f2413}.np.k-fish{background:#1c5b78}
+.mini .np{width:92px;height:68px}
+.rc .np{width:100%;aspect-ratio:1.25;border-radius:5px;align-items:flex-end;padding:12px}.rc .np b{font:400 19px/1.2 Suez,serif;margin:0}
+.np.strip{display:block;width:100%;height:80px;border-radius:0;background:var(--g) url(tile.svg) center/40px}

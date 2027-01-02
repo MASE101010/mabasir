@@ -5,10 +5,12 @@ on:
   schedule:
     - {cron: '33,43,53 6 * * *', timezone: 'Asia/Jerusalem'}
     - {cron: '3,13,23,33,43,53 7-10 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '43,53 11 * * *', timezone: 'Asia/Jerusalem'}
     - {cron: '3,13,23,33,43,53 12-15 * * *', timezone: 'Asia/Jerusalem'}
-    - {cron: '51,56 19 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '33,43,53 19 * * *', timezone: 'Asia/Jerusalem'}
     - {cron: '3,13,23,33,43,53 20-22 * * *', timezone: 'Asia/Jerusalem'}
   workflow_dispatch:
+    inputs: {auto: {description: 'הפעלה אוטומטית, רק אם הגיע הזמן', type: boolean, default: false}}
   push: {branches: [main], paths: ['pipeline/**', 'www/catalog.js', '.github/workflows/prices.yml']}
 permissions: {contents: write, actions: write}
 concurrency: {group: prices, cancel-in-progress: false}
@@ -22,7 +24,7 @@ jobs:
         run: |
           mkdir -p out
           git fetch -q --depth 1 origin data && git show FETCH_HEAD:prices.json > prev.json || echo '{}' > prev.json
-          if [ "${{ github.event_name }}" = schedule ]; then r=$(python3 pipeline/due.py prev.json); else r=yes; fi
+          if [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.auto }}" = true ]; then r=$(python3 pipeline/due.py prev.json); else r=yes; fi
           echo "collect: $r"; echo "go=$r" >> "$GITHUB_OUTPUT"
       - if: steps.due.outputs.go == 'yes'
         uses: actions/setup-python@v5
@@ -30,7 +32,7 @@ jobs:
       - if: steps.due.outputs.go == 'yes'
         run: pip install -q il-supermarket-scraper==1.0.8 && node pipeline/export_catalog.js && python pipeline/test_prices.py
       - if: steps.due.outputs.go == 'yes'
-        run: python pipeline/prices.py --prev prev.json --out out/prices.json ${{ github.event_name != 'schedule' && '--raw out/raw' || '' }} 2>&1 | grep -v "INFO" | tee out/log.txt | tail -60
+        run: python pipeline/prices.py --prev prev.json --out out/prices.json ${{ github.event_name != 'schedule' && !inputs.auto && '--raw out/raw' || '' }} 2>&1 | grep -v "INFO" | tee out/log.txt | tail -60
       - name: שמירה
         if: steps.due.outputs.go == 'yes'
         run: |
