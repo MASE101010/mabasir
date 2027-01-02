@@ -4,7 +4,7 @@
 
 - `www/` האפליקציה. `catalog.js` מצרכים וכללי זיהוי, `recipes.js` מתכונים, `engine.js` התכנון והסל, `config.js` כתובת מחירים ומזהי פרסומות.
 - `pipeline/prices.py` איסוף קובצי שקיפות המחירים ובניית `prices.json`.
-- `.github/workflows/prices.yml` רץ כל שעה ומעלה ל-GitHub Pages. `android.yml` בונה APK.
+- `.github/workflows/prices.yml` אוסף מחירים בבוקר, בצהריים ובערב (שעון ישראל) לענף data. `android.yml` בונה APK.
 
 ## לפני חנויות
 1. ב-`www/config.js`: מזהי AdMob אמיתיים ו-`test:false`. במשתני ה-repo: `ADMOB_ANDROID`, `ADMOB_IOS`.

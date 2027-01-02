@@ -1,25 +1,43 @@
 name: prices
-# כל שעה: אוסף מחירים מהרשתות ושומר אותם בענף data, שממנו האפליקציה קוראת
+# שלוש פעמים ביום לפי שעון ישראל: בוקר, צהריים ו-20:00. המחירים נשמרים בענף data, שממנו האפליקציה קוראת.
+# התזמון של GitHub לא מדויק, לכן יש ניסיון כל כמה דקות בכל חלון. אחרי שאחד הצליח, השאר נגמרים מיד.
 on:
-  schedule: [{cron: '43 * * * *'}]
+  schedule:
+    - {cron: '33,43,53 6 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '3,13,23,33,43,53 7-10 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '3,13,23,33,43,53 12-15 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '51,56 19 * * *', timezone: 'Asia/Jerusalem'}
+    - {cron: '3,13,23,33,43,53 20-22 * * *', timezone: 'Asia/Jerusalem'}
   workflow_dispatch:
   push: {branches: [main], paths: ['pipeline/**', 'www/catalog.js', '.github/workflows/prices.yml']}
-permissions: {contents: write}
-concurrency: {group: prices, cancel-in-progress: true}
+permissions: {contents: write, actions: write}
+concurrency: {group: prices, cancel-in-progress: false}
 jobs:
   collect:
-    # רשתות שחסומות מחוץ לישראל דורשות runner בישראל: מגדירים משתנה RUNNER בשם התווית שלו
-    runs-on: ${{ vars.RUNNER || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - id: due
+        run: |
+          mkdir -p out
+          git fetch -q --depth 1 origin data && git show FETCH_HEAD:prices.json > prev.json || echo '{}' > prev.json
+          if [ "${{ github.event_name }}" = schedule ]; then r=$(python3 pipeline/due.py prev.json); else r=yes; fi
+          echo "collect: $r"; echo "go=$r" >> "$GITHUB_OUTPUT"
+      - if: steps.due.outputs.go == 'yes'
+        uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install -q il-supermarket-scraper==1.0.8 && node pipeline/export_catalog.js && python pipeline/test_prices.py
-      - run: mkdir -p out && (curl -fsS -m 30 "https://raw.githubusercontent.com/${{ github.repository }}/data/prices.json" -o prev.json || echo '{}' > prev.json)
-      - run: python pipeline/prices.py --prev prev.json --out out/prices.json ${{ github.event_name != 'schedule' && '--raw out/raw' || '' }} 2>&1 | grep -v "INFO" | tee out/log.txt | tail -60
+      - if: steps.due.outputs.go == 'yes'
+        run: pip install -q il-supermarket-scraper==1.0.8 && node pipeline/export_catalog.js && python pipeline/test_prices.py
+      - if: steps.due.outputs.go == 'yes'
+        run: python pipeline/prices.py --prev prev.json --out out/prices.json ${{ github.event_name != 'schedule' && '--raw out/raw' || '' }} 2>&1 | grep -v "INFO" | tee out/log.txt | tail -60
       - name: שמירה
+        if: steps.due.outputs.go == 'yes'
         run: |
           test -s out/prices.json
           cd out && git init -q -b data && git config user.name prices && git config user.email prices@users.noreply.github.com
           git add -A && git commit -qm "prices" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data
+      - name: מניעת כיבוי התזמון אחרי 60 יום בלי שינויים בקוד
+        if: steps.due.outputs.go == 'yes'
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/prices.yml/enable"
+        env: {GH_TOKEN: '${{ github.token }}'}

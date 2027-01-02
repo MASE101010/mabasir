@@ -12,10 +12,10 @@ var S=fresh();
 /* שמירה במכשיר: בדפדפן וגם באחסון הקבוע של הטלפון, כדי שלא יימחק */
 var PREF=window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform()&&Capacitor.Plugins&&Capacitor.Plugins.Preferences;
 function okPlan(pl){return !!(pl&&Array.isArray(pl.weeks)&&pl.weeks.length&&pl.weeks.every(function(w){return w&&Array.isArray(w.days)}))}
-function load(sv){if(!sv||!sv.p)return false;var f=fresh();S=Object.assign(f,sv);S.p=Object.assign(cp(D0),sv.p);['check','wa'].forEach(function(k){if(!S[k]||typeof S[k]!=='object')S[k]=fresh()[k]});
+function load(sv){if(!sv||!sv.p)return false;var f=fresh();S=Object.assign(f,sv);S.p=Object.assign(cp(D0),sv.p);var cid=function(c){return !c||CHAINS.some(function(x){return x.id===c})?c:'other'};S.p.chain=cid(S.p.chain);['check','wa'].forEach(function(k){if(!S[k]||typeof S[k]!=='object')S[k]=fresh()[k]});
   ['extra','fav','hist','seen','cooked'].forEach(function(k){if(!Array.isArray(S[k]))S[k]=[]});
   var fix=function(pl){pl.weeks.forEach(function(w){w.days.forEach(function(d){if(d.id&&!RB[d.id])d.id=null})})};
-  if(okPlan(S.plan))fix(S.plan);else S.plan=null;S.hist=S.hist.filter(function(h){return h&&okPlan(h.plan)});S.hist.forEach(function(h){fix(h.plan)});
+  if(okPlan(S.plan))fix(S.plan);else S.plan=null;S.hist=S.hist.filter(function(h){return h&&okPlan(h.plan)});S.hist.forEach(function(h){fix(h.plan);h.chain=cid(h.chain)});
   S.p.pantry=S.p.pantry.filter(function(i){return ING[i]});S.fav=S.fav.filter(function(i){return RB[i]});S.seen=S.seen.filter(function(i){return RB[i]});S.cooked=S.cooked.filter(function(c){return c&&RB[c.id]});return true}
 try{load(JSON.parse(localStorage.getItem(KEY)||'null'))}catch(e){S=fresh()}
 function save(){var j=JSON.stringify(S);try{localStorage.setItem(KEY,j)}catch(e){}if(PREF)PREF.set({key:KEY,value:j}).catch(function(){})}

@@ -188,7 +188,7 @@ def main():
         res = {}
     res.setdefault('chains', {}); res.setdefault('branches', {})
     ok = 0
-    now = dt.datetime.now(dt.timezone.utc); weekly = now.weekday() == 5 and now.hour == 2  # רשימת הסניפים מתרעננת פעם בשבוע
+    now = dt.datetime.now(dt.timezone.utc); weekly = now.weekday() == 5 and now.hour < 9  # רשימת הסניפים מתרעננת פעם בשבוע
     todo = [c for c in cat['chains'] if not o.only or c['id'] in o.only.split(',')]
     with cf.ProcessPoolExecutor(o.jobs) as ex:
         jobs = {ex.submit(one_chain, c, cat['items'], o.limit, o.stores or weekly or not res['branches'].get(c['id']), o.raw): c for c in todo}
